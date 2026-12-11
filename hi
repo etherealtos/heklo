@@ -18,8 +18,8 @@
 */
 
 :root {
-  --ocean-bg: url(https://files.catbox.moe/p0clcp.png);
-  --ocean-home-icon: url(https://files.catbox.moe/p0clcp.png);
+  --ocean-bg: url(https://media.discordapp.net/attachments/1549911815956467775/1581035058050105344/p0clcp.png?ex=6b1da524&is=6b1c53a4&hm=164e8e76e1da7a4db756d2cda8080206cc5baf9006a70391e7892ab1cc974da9&format=webp&quality=lossless);
+  --ocean-home-icon: urlhttps://media.discordapp.net/attachments/1549911815956467775/1581035058050105344/p0clcp.png?ex=6b1da524&is=6b1c53a4&hm=164e8e76e1da7a4db756d2cda8080206cc5baf9006a70391e7892ab1cc974da9&format=webp&quality=lossless);
   --ocean-color1: #00d5ce;
   --ocean-color2: #0a173a;
   --ocean-color3: #1487b1;
